@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche ouvrages à vison</title>
+<meta name="theme-color" content="#0d4f57">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<style>
+@font-face{font-family:Barlow;font-weight:400;font-display:swap;src:url(fonts/barlow-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Barlow;font-weight:500;font-display:swap;src:url(fonts/barlow-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Barlow;font-weight:600;font-display:swap;src:url(fonts/barlow-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Semi Condensed";font-weight:600;font-display:swap;src:url(fonts/barlow-semi-condensed-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Semi Condensed";font-weight:700;font-display:swap;src:url(fonts/barlow-semi-condensed-latin-700-normal.woff2) format("woff2")}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1819);--ink:light-dark(#13201f,#e4eeec);--mut:light-dark(#4f6563,#9db3b0);--soft:light-dark(#eaf2f0,#132a2b);--line:light-dark(#c9d9d6,#2a4446);--teal:#0d4f57;--acc:#e39a12;--s0:#2e8b57;--s1:#c9a20c;--s2:#e07a1f;--s3:#c8312b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Barlow Semi Condensed",Barlow,sans-serif;line-height:1.05;margin:0}
+.band{padding-block:clamp(20px,3vw,40px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1000px;margin-inline:auto}
+button{font:600 16px Barlow,sans-serif;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.scroll{overflow-x:auto}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--teal);color:#fff}
+header .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;align-items:center}
+header h1{font-size:clamp(32px,5vw,50px)}
+header p{margin:10px 0 0;color:#cfe3e1;max-width:46ch}
+header svg{width:100%;height:auto;display:block}
+@media(max-width:700px){header .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band">
+  <div class="wrap">
+    <div>
+      <h1>Fiche d'évaluation des ouvrages à vison</h1>
+      <p>Inspection des aménagements de franchissement routier : palissade, grillage, passage canadien, encorbellement, ponton flottant.</p>
+    </div>
+    <svg viewBox="0 0 600 230" role="img" aria-label="Pont routier franchissant un cours d'eau, avec palissade sur la berge et encorbellement sous l'arche">
+      <defs>
+        <linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f8f96"/><stop offset="1" stop-color="#0a3a40"/></linearGradient>
+        <linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5f8a4a"/><stop offset="1" stop-color="#2f5a35"/></linearGradient>
+      </defs>
+      <path d="M0 120 Q80 112 170 140 L230 230 L0 230Z" fill="url(#b)"/>
+      <path d="M600 118 Q520 112 430 140 L370 230 L600 230Z" fill="url(#b)"/>
+      <path d="M170 140 Q300 150 430 140 L370 230 L230 230Z" fill="url(#w)"/>
+      <path d="M210 190 Q300 196 390 190" stroke="#8cc7c9" stroke-width="2" fill="none" opacity=".6"/>
+      <path d="M232 208 Q300 213 368 208" stroke="#8cc7c9" stroke-width="2" fill="none" opacity=".4"/>
+      <path d="M120 74 H480 V104 H448 Q448 168 384 168 H216 Q152 168 152 104 H120Z" fill="#c9cfcc"/>
+      <path d="M152 104 Q152 168 216 168 H384 Q448 168 448 104" fill="none" stroke="#8d9895" stroke-width="5"/>
+      <rect x="100" y="64" width="400" height="14" fill="#3a4342"/>
+      <path d="M100 64 H500" stroke="#f2f2f2" stroke-width="2" stroke-dasharray="16 12"/>
+      <rect x="196" y="150" width="190" height="7" rx="2" fill="#8a5a2b"/>
+      <rect x="196" y="157" width="190" height="4" fill="#5b3a1b"/>
+      <g fill="#a46a33">
+        <rect x="20" y="102" width="9" height="34" rx="1"/><rect x="40" y="104" width="9" height="34" rx="1"/><rect x="60" y="107" width="9" height="34" rx="1"/><rect x="80" y="111" width="9" height="34" rx="1"/><rect x="100" y="116" width="9" height="34" rx="1"/><rect x="120" y="122" width="9" height="34" rx="1"/><rect x="140" y="130" width="9" height="30" rx="1"/><rect x="160" y="138" width="9" height="26" rx="1"/>
+      </g>
+      <path d="M18 112 L172 150" stroke="#6e4422" stroke-width="3"/>
+      <g transform="translate(268 136)">
+        <path d="M0 12 Q6 2 22 4 Q38 4 46 8 Q52 6 56 10 Q54 15 46 15 Q30 17 12 16 Q4 17 0 12Z" fill="#3b2516"/>
+        <path d="M52 13 Q55 13 56 11" stroke="#f4f1ea" stroke-width="2" fill="none"/>
+        <path d="M0 12 Q-10 10 -16 14" stroke="#3b2516" stroke-width="5" stroke-linecap="round" fill="none"/>
+      </g>
+      <g font-family="Barlow, sans-serif" font-size="15" fill="#fff" font-weight="600">
+        <text x="510" y="58">RD</text>
+        <text x="16" y="94">palissade</text>
+        <text x="236" y="128" fill="#173c40">encorbellement</text>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<style>
+#status{background:var(--soft);border-bottom:1px solid var(--line)}
+#status .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px 24px}
+.k{font-size:14px;color:var(--mut)}
+.v{font:700 22px/1.15 "Barlow Semi Condensed",sans-serif}
+.bar{height:8px;background:var(--line);border-radius:4px;margin-top:8px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--teal);width:0}
+.vd-0{color:var(--s0)}.vd-1{color:var(--s2)}.vd-2{color:var(--s3)}
+nav.scroll{display:flex;gap:8px;margin-top:16px;padding-bottom:2px}
+nav a{flex:none;color:var(--ink);text-decoration:none;border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:8px 14px;font-weight:600;font-size:15px}
+</style>
+<section id="status" class="band" aria-label="Synthèse de la fiche">
+  <div class="wrap">
+    <div><div class="k">Ouvrage</div><div class="v" id="s_ouv">Sans numéro</div></div>
+    <div><div class="k">Verdict</div><div class="v" id="s_vd">À compléter</div></div>
+    <div><div class="k">Priorité</div><div class="v" id="s_pr">—</div></div>
+    <div><div class="k">État technique</div><div class="v" id="s_c">—</div></div>
+    <div><div class="k">Fiche remplie</div><div class="v" id="s_pc">0 %</div><div class="bar"><i id="s_bar"></i></div></div>
+  </div>
+  <div class="wrap"><nav class="scroll" aria-label="Sections">
+    <a href="#A">A. Identification</a><a href="#B">B. Contexte</a><a href="#C">C. État technique</a><a href="#D">D. Fonctionnalité</a><a href="#E">E. Entretien</a><a href="#F">F. Décision</a><a href="#saved">Fiches enregistrées</a><a href="#sources">Sources</a>
+  </nav></div>
+</section>
+
+<style>
+#form section{padding-block:28px 8px;border-bottom:1px solid var(--line)}
+#form h2{font-size:clamp(26px,3.4vw,34px);margin-bottom:6px}
+#form h2 b,.cg h3{color:var(--teal)}
+:root[data-theme=dark] #form h2 b,:root[data-theme=dark] .cg h3{color:#5fb6bd}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #form h2 b,:root:not([data-theme=light]) .cg h3{color:#5fb6bd}}
+.intro{color:var(--mut);margin:0 0 8px;max-width:70ch}
+.fld{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:8px 20px;padding:14px 0;border-top:1px solid var(--line)}
+.lab{font-weight:600}
+.lab small{display:block;font-weight:400;color:var(--mut);font-size:14px}
+@media(max-width:640px){.fld{grid-template-columns:minmax(0,1fr)}}
+input[type=text],input[type=date],input[type=datetime-local],textarea{width:100%;font:16px Barlow,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;min-height:44px}
+textarea{resize:vertical}
+input.x{margin-top:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative}
+.chip input{position:absolute;opacity:0;width:1px;height:1px}
+.chip span{display:inline-flex;align-items:center;min-height:44px;padding:6px 14px;border:1px solid var(--line);border-radius:8px;background:var(--bg);cursor:pointer;font-weight:500;user-select:none}
+.chip span::before{content:"";width:14px;height:14px;border:2px solid var(--mut);border-radius:3px;margin-right:8px;flex:none}
+.chip input:checked+span{background:var(--teal);border-color:var(--teal);color:#fff}
+.chip input:checked+span::before{border-color:#fff;background:#fff;box-shadow:inset 0 0 0 3px var(--teal)}
+.chip input:focus-visible+span{outline:3px solid var(--acc);outline-offset:2px}
+.gps{display:flex;gap:8px;flex-wrap:wrap}.gps input{flex:1 1 200px}.gps button{flex:none}
+.gst{font-size:14px;color:var(--mut);margin-top:6px}.gst a{color:inherit}
+.auto{font-size:14px;color:var(--mut);margin-top:6px}
+.auto.ovr{color:var(--s2);font-weight:600}
+details.ref{margin-top:6px;font-size:15px;color:var(--mut)}
+details.ref summary{cursor:pointer;font-weight:600;color:var(--ink);padding:6px 0}
+details.ref p{margin:4px 0 0;max-width:70ch}
+details.ref svg{display:block;width:100%;max-width:460px;height:auto;margin-top:8px}
+.phs{margin-top:8px}
+.thumbs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}
+.thumbs figure{position:relative;margin:0;width:96px;height:96px;border-radius:8px;overflow:hidden;border:1px solid var(--line)}
+.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.thumbs button{position:absolute;top:4px;right:4px;min-height:32px;width:32px;padding:0;border-radius:50%;background:rgba(0,0,0,.65);color:#fff;border:0;font-size:18px;line-height:1}
+.btn{display:inline-flex;align-items:center;font:600 16px Barlow,sans-serif;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.btn:focus-within{outline:3px solid var(--acc);outline-offset:2px}
+</style>
+<main id="form" class="wrap" style="padding-inline:max(5vw,16px)"></main>
+
+<style>
+.cg h3{font:700 21px/1.1 "Barlow Semi Condensed",sans-serif;margin:24px 0 2px}
+.crow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 16px;padding:14px 0;border-top:1px solid var(--line);align-items:start}
+.crow .chips{flex-wrap:nowrap;gap:6px}
+.crow .chip span{min-width:48px;justify-content:center;padding:6px 10px}
+.crow .chip span::before{display:none}
+.crow .full{grid-column:1/-1}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--s3);border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-left:6px;vertical-align:1px}
+.chip input:checked+span.n0{background:var(--s0);border-color:var(--s0)}
+.chip input:checked+span.n1{background:var(--s1);border-color:var(--s1);color:#1b1600}
+.chip input:checked+span.n2{background:var(--s2);border-color:var(--s2)}
+.chip input:checked+span.n3{background:var(--s3);border-color:var(--s3)}
+.chip input:checked+span.nNA{background:var(--mut);border-color:var(--mut)}
+@media(max-width:640px){.crow{grid-template-columns:minmax(0,1fr)}.crow .chips{flex-wrap:wrap}}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:15px;margin:4px 0 8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+#csum{margin:6px 0 4px;font-weight:600}
+.rule{background:var(--soft);border-left:4px solid var(--acc);padding:12px 14px;border-radius:0 8px 8px 0;margin:8px 0 4px;max-width:80ch}
+.rule p{margin:0 0 6px}.rule p:last-child{margin:0}
+</style>
+
+<style>
+#saved h2,#sources h2{font-size:clamp(26px,3.4vw,34px);margin-bottom:8px}
+#list{list-style:none;padding:0;margin:0}
+#list li{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;padding:12px 0;border-top:1px solid var(--line)}
+#list li div{flex:1 1 220px}
+#list li span{display:block;color:var(--mut);font-size:14px}
+#list .act{display:flex;gap:8px}
+.empty{color:var(--mut)}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+#sources{background:var(--soft)}
+#sources ol{margin:0;padding-left:1.3em;max-width:80ch}
+#sources li{margin-bottom:6px}
+</style>
+<section id="saved" class="band"><div class="wrap">
+  <h2>Fiches enregistrées</h2>
+  <p class="intro">Conservées sur cet appareil uniquement. Exportez-les régulièrement : le fichier sert de sauvegarde, garde les photos et permet de passer du téléphone au PC.</p>
+  <div class="tools"><button type="button" id="b_exp">Exporter toutes les fiches</button><button type="button" id="b_csv">Exporter en tableur (CSV)</button><label class="btn" for="f_imp">Importer un fichier</label><input type="file" id="f_imp" accept=".json,application/json" hidden></div>
+  <ul id="list"></ul>
+</div></section>
+
+<section id="sources" class="band"><div class="wrap">
+  <h2>Sources des valeurs de référence</h2>
+  <p class="intro">Les repères affichés sous les critères sont des préconisations : ils guident la notation mais ne remplacent pas l'avis d'un spécialiste du vison.</p>
+  <ol>
+    <li><strong>Cerema 2019</strong> : Clôtures routières et ferroviaires &amp; faune sauvage. Critères de choix et recommandations d'implantation. Collection Connaissances.</li>
+    <li><strong>Cerema 2021</strong> : Les passages à faune. Préserver et restaurer les continuités écologiques avec les infrastructures linéaires de transport (fiches 11 et 21). Collection Références.</li>
+    <li><strong>MAGRAMA 2016</strong> : Technical prescriptions for wildlife crossing and fence design, 2e édition, ministère espagnol de l'Agriculture, de l'Alimentation et de l'Environnement (fiches 9, 12 et 14).</li>
+    <li><strong>PNA Vison d'Europe 2021-2031</strong> : DREAL Nouvelle-Aquitaine, GRIFS, Cistude Nature, OFB (biologie de la reproduction p. 21, périodes de collisions p. 26).</li>
+    <li><strong>Soanes et al. 2024</strong>, Journal of Applied Ecology 61 : 417-430. Les banquettes et le couvert végétal font partie des mesures les mieux étayées pour les petits mammifères.</li>
+  </ol>
+</div></section>
+
+<style>
+#bar{position:sticky;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:10px max(5vw,16px) calc(10px + env(safe-area-inset-bottom,0px));z-index:5}
+#bar .wrap{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.pri{background:var(--teal)!important;color:#fff!important;border-color:var(--teal)!important}
+#msg{color:var(--mut);font-size:14px;margin-left:auto}
+dialog{border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);max-width:min(560px,92vw);padding:20px}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+dialog .act{display:flex;gap:8px;justify-content:flex-end;margin-top:14px;flex-wrap:wrap}
+#rep{position:fixed;inset:0;background:var(--bg);z-index:20;overflow:auto;display:none}
+#rep.on{display:block}
+#rep .top{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px);display:flex;flex-wrap:wrap;gap:8px;align-items:center;z-index:2}
+#rep .top span{color:var(--mut);font-size:14px;flex:1 1 200px}
+#repbody{max-width:860px;margin:0 auto;padding:16px max(5vw,16px) 60px}
+#repbody h1{font-size:30px;margin:8px 0}
+#repbody h2{font-size:22px;margin:22px 0 6px;color:var(--teal)}
+#repbody table{width:100%;border-collapse:collapse;font-size:15px}
+#repbody td{border-top:1px solid var(--line);padding:6px 8px 6px 0;vertical-align:top}
+#repbody td:first-child{width:38%;color:var(--mut)}
+#repbody .ph{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+#repbody .ph img{width:180px;max-width:46%;height:auto;border-radius:6px}
+</style>
+<div id="bar"><div class="wrap">
+  <button class="pri" id="b_save" type="button">Enregistrer</button>
+  <button id="b_rep" type="button">Compte rendu</button>
+  <button id="b_new" type="button">Nouvelle fiche</button>
+  <button id="b_ex" type="button">Exemple</button>
+  <span id="msg" aria-live="polite"></span>
+</div></div>
+
+<div id="rep" role="dialog" aria-modal="true" aria-label="Compte rendu">
+  <div class="top"><button id="r_close" type="button">Fermer</button><button id="r_dl" class="pri" type="button">Télécharger (HTML)</button><button id="r_copy" type="button">Copier le texte</button><button id="r_share" type="button" hidden>Partager</button><span id="r_note">Le fichier HTML s'ouvre dans le navigateur et s'imprime en PDF.</span></div>
+  <div id="repbody"></div>
+</div>
+
+<dialog id="dlg"><p id="dlg_t"></p><div class="act"><button id="dlg_no" type="button">Annuler</button><button id="dlg_ok" class="pri" type="button">Confirmer</button></div></dialog>
+
+<script>
+{
+/* ---------- Données de la fiche ---------- */
+const ACT_INT=['Service des routes / centre d\'exploitation','Service environnement du Département'];
+const ACT_EXT=['LPO','GREGE','Charente Nature','OFB','Syndicat de rivière','Commune','Entreprise prestataire','Riverain / exploitant agricole'];
+const hasT=(s,l)=>{const t=s.type||[];return !t.length||l.some(x=>t.includes(x))};
+const S=[
+{id:'A',t:'Identification',f:[
+ ['num',"N° de l'ouvrage"],
+ ['rd','Route (RD) / point repère (PR)'],
+ ['commune','Commune'],
+ ['cours',"Cours d'eau franchi"],
+ ['gps_d',"Coordonnées GPS début d'ouvrage",{t:'gps'}],
+ ['gps_f',"Coordonnées GPS fin d'ouvrage",{t:'gps'}],
+ ['type',"Type d'aménagement",{o:['Palissade bois','Grillage','Passage canadien','Encorbellement','Ponton flottant','Autre'],m:1,x:'Autre',h:'Plusieurs choix possibles. Détermine les points contrôlés en C.',ph:1,pl:"Ajouter des photos de l'aménagement"}],
+ ['annee','Année de pose'],
+ ['gest','Gestionnaire'],
+ ['date','Date et heure',{t:'datetime-local'}],
+ ['obs','Observateur·trice'],
+ ['visite','Type de visite',{o:['Inspection annuelle','Après crue / tempête','Suite à signalement','Après travaux','Autre'],x:'Autre'}],
+ ['cond',"Conditions (météo, niveau d'eau)"]]},
+{id:'B',t:'Contexte écologique',f:[
+ ['habitat','Habitats riverains',{o:['Ripisylve','Boisement','Prairie','Culture','Roselière','Zone bâtie','Autre'],m:1,x:'Autre',h:'Plusieurs choix possibles'}],
+ ['berge','Continuité de la végétation de berge',{o:['Continue','Discontinue','Absente'],h:'Une végétation continue guide le vison jusqu\'à l\'entrée du passage (MAGRAMA 2016, fiches 9 et 12).',show:s=>hasT(s,['Encorbellement','Ponton flottant'])}],
+ ['indices','Indices de présence de faune',{o:['Non','Oui','Je ne sais pas'],h:'Observer et photographier sans manipuler, avec une échelle (règle, pièce).',ph:1,pl:"Ajouter des photos d'indices"}],
+ ['ind_grp','Groupe concerné',{o:['Mustélidé','Autre mammifère','Chiroptère','Amphibien','Reptile','Oiseau','Poisson','Invertébré','Autre'],m:1,x:'Autre',show:s=>s.indices==='Oui'}],
+ ['ind_d','Espèce ou indice observé',{h:'Épreinte, empreinte, coulée, reste de repas…',show:s=>s.indices==='Oui'}],
+ ['mort','Mortalité routière observée à proximité',{o:['Non','Oui'],x:'Oui',xp:'Espèce, date, position',ph:1,pl:'Photos de la mortalité'}],
+ ['donnees','Données de présence connues',{o:['Oui','Non','À vérifier']}],
+ ['don_src','Source des données',{o:['LPO','GREGE','Charente Nature','OFB','Autre'],m:1,x:'Autre',show:s=>s.donnees==='Oui'}]]},
+{id:'C',t:'État technique',c:1},
+{id:'D',t:'Fonctionnalité globale',f:[
+ ['d_cont','Continuité sur toute la longueur',{o:['Oui','Partielle','Non']}],
+ ['d_dir','Animal dirigé vers le passage, accès à la chaussée empêché',{o:['Oui','Partiellement','Non']}],
+ ['d_pass','Passage utilisable',{o:['Oui','Partiellement','Non','Sans objet'],h:'Encorbellement, ponton. « Sans objet » pour une barrière seule.'}],
+ ['d_ind',"Indices d'utilisation du passage",{o:['Oui','Non','Non recherché'],ph:1,pl:"Photos des indices d'utilisation"}],
+ ['verdict','Verdict',{o:['Fonctionnel','Fonctionnel avec réserves','Non fonctionnel'],auto:'v'}],
+ ['verdict_j','Justification du verdict modifié',{ta:1,show:s=>!!s.verdict_m}]]},
+{id:'E',t:'Entretien',f:[
+ ['e_date','Dernière intervention : date',{t:'date'}],
+ ['e_nat','Dernière intervention : nature'],
+ ['e_qui','Dernière intervention : par qui',{o:[...ACT_INT,...ACT_EXT,'Autre'],m:1,x:'Autre',h:'Internes : deux premiers choix. Externes : les suivants.'}],
+ ['e_qui_n','Nom exact de l\'intervenant ou du prestataire',{h:'Entreprise, agent, structure…',show:s=>has(s.e_qui)}],
+ ['e_need','Entretien nécessaire',{o:['Fauche','Taille','Nettoyage (débris, sédiments)','Réparation','Remplacement','Aucun'],m:1,info:'need'}],
+ ['e_per','Compatible avec les périodes sensibles',{o:['Oui','Non','À vérifier'],h:'À valider avec LPO / GREGE / OFB',info:'per'}],
+ ['e_vol','Vol ou dégradation constaté',{o:['Non','Oui'],x:'Oui',xp:'Nature, date',ph:1,pl:'Photos du vol ou de la dégradation'}],
+ ['e_pl','Plainte envisagée',{o:['Oui','Non','À vérifier (voir avec la hiérarchie)'],show:s=>s.e_vol==='Oui'}]]},
+{id:'F',t:'Décision',f:[
+ ['prio','Priorité',{o:['P1 immédiate','P2 sous quelques mois','P3 à programmer','Aucune action'],auto:'p'}],
+ ['prio_j','Justification de la priorité modifiée',{ta:1,show:s=>!!s.prio_m}],
+ ['action','Action recommandée',{ta:1}],
+ ['cout','Coût estimé'],
+ ['resp','Responsable'],
+ ['f_date','Date prévue',{t:'date'}],
+ ['next','Prochain contrôle',{t:'date'}],
+ ['autres','Autres photos',{t:'ph'}],
+ ['rem','Remarques',{ta:1}]]}
+];
+const INFO={
+ need:`<p><b>Fauche, taille :</b> dégager le pied de la barrière sur 1 à 1,5 m à la débroussailleuse ou 2 à 3 m à la machine, sans destruction massive de la végétation ; élaguer les branches qui touchent la barrière (Cerema 2019). Garder la végétation de berge continue jusqu'à l'entrée du passage ; là où il n'y a pas de clôture, supprimer les arbustes qui relient l'entrée à la chaussée (MAGRAMA 2016, fiches 9 et 12). Le gyrobroyage est un facteur de mortalité du vison (PNA 2021-2031).</p>
+ <p><b>Nettoyage :</b> retirer déchets, sédiments et embâcles, en particulier après une crue (MAGRAMA 2016, fiche 9).</p>
+ <p><b>Réparation :</b> toute brèche doit être colmatée (Cerema 2019).</p>
+ <p><b>Remplacement :</b> grillage petite faune environ tous les 15 ans, grillage grande faune 30 ans et plus, poteaux bois 15 à 20 ans (Cerema 2019).</p>
+ <p><b>Fréquence des contrôles :</b> tous les 3 mois la première année, puis au moins tous les 6 mois (MAGRAMA 2016, fiche 14) ; 1 à 3 visites par an consignées dans un cahier d'entretien (Cerema 2019).</p>`,
+ per:`<p><b>Vison d'Europe (PNA 2021-2031, p. 21) :</b> œstrus des femelles de mars à juin, naissances d'avril à août, allaitement pendant 10 semaines, jeunes émancipés entre 2,5 et 4 mois.</p>
+ <p><b>Collisions routières (p. 26) :</b> pics de mars à avril-mai et de mi-juillet à septembre-novembre.</p>
+ <p>Le PNA ne fixe pas de calendrier de travaux : la période est à valider avec LPO, GREGE ou OFB. Plantations : de novembre à mi-mars, hors gel (Cerema 2021).</p>`
+};
+const SCHEMA=`<svg viewBox="0 0 460 210" role="img" aria-label="Schéma de la hauteur utile d'une barrière">
+<rect x="0" y="150" width="460" height="60" fill="#8a6a45"/>
+<path d="M130 150 Q185 118 200 128 L200 150Z" fill="#b88a55"/>
+<rect x="200" y="40" width="16" height="110" fill="#a46a33"/>
+<path d="M216 40 L240 28" stroke="#a46a33" stroke-width="6"/>
+<path d="M60 150 Q80 70 150 60 Q170 90 185 110" fill="none" stroke="#3f7a3a" stroke-width="7" stroke-linecap="round"/>
+<g stroke="currentColor" stroke-width="2" fill="currentColor">
+<path d="M262 40 V150" /><path d="M256 46 L262 38 L268 46Z"/><path d="M256 144 L262 152 L268 144Z"/>
+<path d="M330 40 V128" stroke="#c8312b"/><path d="M324 46 L330 38 L336 46Z" fill="#c8312b" stroke="#c8312b"/><path d="M324 122 L330 130 L336 122Z" fill="#c8312b" stroke="#c8312b"/>
+<path d="M216 40 H340" stroke-dasharray="4 4"/><path d="M190 128 H340" stroke-dasharray="4 4" stroke="#c8312b"/>
+</g>
+<g font-family="Barlow, sans-serif" font-size="14" fill="currentColor">
+<text x="270" y="100">hauteur</text><text x="270" y="116">posée</text>
+<text x="340" y="84" fill="#c8312b" font-weight="600">hauteur</text><text x="340" y="100" fill="#c8312b" font-weight="600">utile</text>
+<text x="110" y="172" fill="#fff">dépôts au pied</text>
+<text x="40" y="52">végétation-échelle</text>
+<text x="10" y="196" fill="#fff">Mesurer depuis le sol actuel, dépôts compris.</text>
+</g></svg>`;
+const CG=[
+ {t:'Barrière de guidage',on:['Palissade bois','Grillage','Passage canadien','Autre'],r:[
+  ['c0','Continuité de la barrière (trou, lacune, vol)',1,"Toute brèche doit être colmatée (Cerema 2019). Pour le vison, aucun espace au sol de plus de 2 cm (Cerema 2021, fiche 21)."],
+  ['c1','Extrémités (contournement possible)',1,"Barrière raccordée sans jour aux murs ou culées de l'ouvrage (MAGRAMA 2016, fiche 14). Extrémités retournées et prolongées d'environ 300 m au-delà de la section à risque pour la petite faune (Cerema 2019)."],
+  ['c2','Hauteur utile',1,"Vison : grillage de 1 m avec retour à 45° vers l'extérieur de la route ; sans retour, le vison franchit plus de 2 m (MAGRAMA 2016, fiche 14). Barrière pleine : 80 à 100 cm pour le vison et la loutre (Cerema 2021, fiche 21). Une branche ou un dépôt qui atteint le sommet annule la hauteur.",1],
+  ['c3','Ancrage au sol / sous-cavage',1,"Pied enterré sur 30 à 50 cm, indispensable pour la petite faune (Cerema 2019 et 2021). À défaut : 20 cm enterrés avec retour en L de 30 cm vers l'extérieur (MAGRAMA 2016, fiche 14)."]]},
+ {t:'Palissade bois',on:['Palissade bois'],r:[
+  ['c4','Planches manquantes ou pourries',1,"Une planche manquante est une brèche : la continuité est rompue."],
+  ['pb1','Interstices entre planches',1,"Aucun jour de plus de 2 cm (repère vison, Cerema 2021, fiche 21)."],
+  ['pb2','Qualité des plots / poteaux',0,"Poteaux bois : durée de vie de 15 à 20 ans (Cerema 2019)."],
+  ['pb3','Végétation ou objet permettant de passer par-dessus',1,"Branches, ronces ou dépôts contre la palissade servent d'échelle : le vison grimpe (MAGRAMA 2016, fiche 14). Élaguer (Cerema 2019)."]]},
+ {t:'Grillage',on:['Grillage'],r:[
+  ['c5','Dégradation (fixation, corrosion, déchirure, réparations provisoires)',1,"Vison : maille soudée de 2 × 2 cm, hauteur 1 m, retour à 45°, pied enterré (MAGRAMA 2016, fiche 14). Petite faune : maille de 13 à 50 mm selon l'espèce, 1 m, enterré sur 50 cm (Cerema 2019, annexe 3). Grillage petite faune à remplacer environ tous les 15 ans (Cerema 2019)."],
+  ['gr_p','Qualité des plots / poteaux',0,"Poteaux bien ancrés et alignés ; poteaux bois : 15 à 20 ans (Cerema 2019)."]]},
+ {t:'Passage canadien',on:['Passage canadien'],r:[
+  ['pc1','Dégradation (grille, fosse, colmatage)',0,"Barreaux espacés de 8 à 10 cm, fosse de 50 cm de profondeur, longueur de 2 à 3 m, échappatoire pour la petite faune tombée dans la fosse et évacuation des eaux (Cerema 2019, annexe 5). Conçu pour la grande faune : il ne retient pas le vison à lui seul."],
+  ['pc_p','Qualité des plots / supports',0,""],
+  ['pc4','Raccord avec la barrière',1,"Aucun jour entre la grille et la barrière petite faune : la petite faune se faufile partout (Cerema 2019)."]]},
+ {t:'Encorbellement',on:['Encorbellement'],r:[
+  ['c6','Accès depuis les berges (rampes, raccord, marche)',1,"Raccord continu aux berges, sans marche ni affouillement à l'entrée (Cerema 2021, fiche 11). Rampes d'accès : pente de 30° conseillée, 45° maximum (MAGRAMA 2016, fiche 9)."],
+  ['en_l','Largeur utile',1,"0,5 m minimum (Cerema 2021, fiche 11 ; MAGRAMA 2016, fiche 9). En gradins : 40 cm minimum par niveau et 50 cm maximum entre deux niveaux (Cerema 2021)."],
+  ['en_t',"Tirant d'air au-dessus du cheminement",1,"0,7 m minimum, 0,5 m si une contrainte technique le justifie (Cerema 2021, fiche 11)."],
+  ['en3',"Mise hors d'eau (submersion en crue)",1,"Hors d'eau même en crue ; pour le vison, calage sur la crue décennale au minimum (Cerema 2021, fiche 11)."],
+  ['en1','Fixation et stabilité',1,""],
+  ['en2','Obstruction (débris, embâcles, dépôts)',1,"Retirer déchets, sédiments et embâcles, surtout après une crue (MAGRAMA 2016, fiche 9)."]]},
+ {t:'Ponton flottant',on:['Ponton flottant'],r:[
+  ['c7','Flottabilité',1,""],
+  ['po1','Accroche et guidage (câbles, ancrages)',1,""],
+  ['po2','Accessibilité (rampes, raccord berge)',1,"Par analogie avec les banquettes : rampe continue avec la berge, pente de 30° conseillée, 45° maximum (MAGRAMA 2016, fiche 9)."],
+  ['po_l','Largeur utile',1,"Aucune valeur propre aux pontons flottants dans les documents de référence. Repère : banquette de 0,5 m minimum (Cerema 2021, fiche 11)."],
+  ['po3',"Suivi du niveau d'eau (blocage, débattement)",1,"Le ponton doit suivre la montée des eaux sans se bloquer ni être submergé."]]},
+ {t:'Points communs',on:null,r:[
+  ['c8','Risque de blessure ou de piégeage',1,"Pointes, fils coupants, fosse sans échappatoire, parois verticales : pièges pour la faune (Cerema 2019 et 2021)."],
+  ['c9','Végétation (envahissement, entretien nécessaire)',0,"Végétation de berge continue jusqu'à l'entrée du passage (MAGRAMA 2016, fiches 9 et 12). Pied de barrière dégagé sur 1 à 1,5 m à la main ou 2 à 3 m à la machine (Cerema 2019)."],
+  ['c10','Accès aux parcelles (gêne)',0,""],
+  ['c11','Signalétique (présence, lisibilité)',0,""]]}
+];
+const SC=['NA','0','1','2','3'];
+const KD='vison-fiche-brouillon-v1',KL='vison-fiches-v1';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad=n=>String(n).padStart(2,'0');
+const nowL=()=>{const d=new Date();return `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}`};
+const has=v=>Array.isArray(v)?v.length>0:!!v;
+let st={};
+
+/* ---------- Photos (IndexedDB, repli en mémoire) ---------- */
+const DB={db:null,mem:new Map(),
+ open(){return new Promise(r=>{try{const q=indexedDB.open('vison-photos',1);q.onupgradeneeded=()=>q.result.createObjectStore('p');q.onsuccess=()=>{this.db=q.result;r()};q.onerror=()=>r()}catch(e){r()}})},
+ put(id,d){this.mem.set(id,d);if(!this.db)return Promise.resolve();return new Promise(r=>{try{const t=this.db.transaction('p','readwrite');t.objectStore('p').put(d,id);t.oncomplete=r;t.onerror=r}catch(e){r()}})},
+ get(id){if(this.mem.has(id))return Promise.resolve(this.mem.get(id));if(!this.db)return Promise.resolve(null);return new Promise(r=>{try{const q=this.db.transaction('p').objectStore('p').get(id);q.onsuccess=()=>{if(q.result)this.mem.set(id,q.result);r(q.result||null)};q.onerror=()=>r(null)}catch(e){r(null)}})},
+ del(id){this.mem.delete(id);if(!this.db)return;try{this.db.transaction('p','readwrite').objectStore('p').delete(id)}catch(e){}}};
+const shrink=f=>new Promise((res,rej)=>{const u=URL.createObjectURL(f),img=new Image();img.onload=()=>{const k=Math.min(1,1600/Math.max(img.width,img.height)),c=document.createElement('canvas');c.width=Math.round(img.width*k);c.height=Math.round(img.height*k);c.getContext('2d').drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(u);res(c.toDataURL('image/jpeg',.8))};img.onerror=()=>{URL.revokeObjectURL(u);rej()};img.src=u});
+const phBlock=(k,lab)=>`<div class="phs" id="w_${k}"><div class="thumbs" id="t_${k}"></div><label class="btn" for="pi_${k}">${esc(lab||'Ajouter des photos')}</label><input type="file" id="pi_${k}" data-phin="${k}" accept="image/*" multiple hidden></div>`;
+async function thumbs(k){const el=$('t_'+k);if(!el)return;const ids=st[k]||[];const urls=await Promise.all(ids.map(id=>DB.get(id)));el.innerHTML=ids.map((id,i)=>urls[i]?`<figure><img src="${urls[i]}" alt="Photo ${i+1}"><button type="button" data-phdel="${esc(id)}" data-phk="${k}" aria-label="Supprimer la photo ${i+1}">×</button></figure>`:'').join('')}
+
+/* ---------- Rendu ---------- */
+const chips=(k,opts,m,cls)=>`<div class="chips">${opts.map((v,i)=>`<label class="chip"><input type="checkbox" id="${k}_${i}" data-k="${k}" value="${esc(v)}"${m?' data-m="1"':''}><span${cls?` class="n${v}"`:''}>${esc(v==='NA'?'N/A':v)}</span></label>`).join('')}</div>`;
+const FLD={};
+const fld=([k,l,o={}])=>{
+ FLD[k]={l,o};
+ let b;
+ if(o.t==='ph')b=phBlock(k+'_ph');
+ else if(o.o)b=chips(k,o.o,o.m)+(o.x?`<input class="x" type="text" id="${k}_x" data-k="${k}_x" data-on="${k}|${esc(o.x)}" placeholder="${esc(o.xp||'Préciser')}" aria-label="${esc(l)} : précision" hidden>`:'');
+ else if(o.ta)b=`<textarea id="f_${k}" data-k="${k}" rows="3" aria-label="${esc(l)}"></textarea>`;
+ else if(o.t==='gps')b=`<div class="gps"><input id="f_${k}" data-k="${k}" type="text" placeholder="45.64981, 0.15623" aria-label="${esc(l)}"><button type="button" data-gps="${k}">Position actuelle</button></div><div class="gst" id="g_${k}" aria-live="polite"></div>`;
+ else b=`<input id="f_${k}" data-k="${k}" type="${o.t||'text'}" aria-label="${esc(l)}">`;
+ if(o.auto)b+=`<div class="auto" id="a_${k}"></div>`;
+ if(o.ph&&o.t!=='ph')b+=phBlock(k+'_ph',o.pl);
+ if(o.info)b+=`<details class="ref"><summary>Repères</summary>${INFO[o.info]}</details>`;
+ return `<div class="fld" id="fl_${k}"><div class="lab">${esc(l)}${o.h?`<small>${esc(o.h)}</small>`:''}</div><div>${b}</div></div>`;
+};
+const secC=()=>`<div class="rule"><p><strong>Règle de décision.</strong> Le verdict suit le critère le plus défavorable, pas la moyenne. Seuls les critères marqués « bloquant » (continuité, franchissabilité, sécurité de l'animal) fixent le verdict : un 3 donne « non fonctionnel », un 2 « fonctionnel avec réserves ». Les autres critères orientent la priorité d'entretien.</p><p>Note de 0 à 3 par élément, N/A si sans objet. Une photo est demandée pour chaque note de 2 ou 3.</p></div>
+<div class="legend"><span><i style="background:var(--s0)"></i>0 bon</span><span><i style="background:var(--s1)"></i>1 à surveiller</span><span><i style="background:var(--s2)"></i>2 dégradé</span><span><i style="background:var(--s3)"></i>3 critique</span></div>
+<p class="intro" id="chint"></p><div id="csum"></div>
+${CG.map((g,gi)=>`<div class="cg" data-g="${gi}"><h3>${esc(g.t)}</h3>${g.r.map(([k,l,b,ref,sch])=>`<div class="crow"><div class="lab">${esc(l)}${b?'<span class="tag">bloquant</span>':''}</div>${chips(k,SC,0,1)}<div class="full">${ref||sch?`<details class="ref"><summary>${sch?'Repère et schéma':'Repère'}</summary>${ref?`<p>${esc(ref)}</p>`:''}${sch?SCHEMA:''}</details>`:''}<input type="text" class="x" id="${k}_r" data-k="${k}_r" placeholder="Remarques" aria-label="${esc(l)} : remarques">${phBlock(k+'_ph','Photos du défaut')}</div></div>`).join('')}</div>`).join('')}`;
+$('form').innerHTML=S.map(s=>`<section id="${s.id}"><h2><b>${s.id}.</b> ${esc(s.t)}</h2>${s.c?secC():''}${(s.f||[]).map(fld).join('')}</section>`).join('');
+
+const ALLR=CG.flatMap(g=>g.r);
+const actG=()=>{const t=st.type||[];return CG.filter(g=>!g.on||!t.length||g.on.some(x=>t.includes(x)))};
+const actR=()=>actG().flatMap(g=>g.r);
+const visible=k=>{const o=(FLD[k]||{}).o||{};return !o.show||o.show(st)};
+const fmt=k=>{const v=st[k];let t=Array.isArray(v)?v.join(', '):(v||'');if(st[k+'_x']&&has(v))t+=` (${st[k+'_x']})`;if(st[k+'_acc']&&t)t+=` (précision ± ${st[k+'_acc']} m)`;return t};
+
+/* ---------- Règles : verdict et priorité ---------- */
+const VD=['Fonctionnel','Fonctionnel avec réserves','Non fonctionnel'];
+const LV={Oui:0,'Sans objet':0,Partielle:1,Partiellement:1,Non:2};
+function calc(s){
+ const o=st;st=s;const R=actR();st=o;
+ const num=k=>{const v=s[k];return v&&v!=='NA'?+v:null};
+ const B=R.filter(r=>r[2]).map(r=>[r,num(r[0])]).filter(x=>x[1]!==null),Sx=R.filter(r=>!r[2]).map(r=>[r,num(r[0])]).filter(x=>x[1]!==null);
+ const mB=B.length?Math.max(...B.map(x=>x[1])):null,mS=Sx.length?Math.max(...Sx.map(x=>x[1])):null;
+ const D=[['d_cont','Continuité'],['d_dir','Animal dirigé'],['d_pass','Passage utilisable']];
+ let w=mB===3?2:mB===2?1:0,why=[],miss=[];
+ if(mB>=2)why.push(...B.filter(x=>x[1]===mB).map(x=>`${x[0][1].split(' (')[0]} = ${mB}`));
+ for(const [k,n] of D){const v=s[k];if(!v){miss.push(n);continue}const l=LV[v];if(l>w){w=l;why=[`${n} : ${v}`]}else if(l===w&&l>0)why.push(`${n} : ${v}`)}
+ let v='';if(w===2||!miss.length)v=VD[w];
+ let p='';if(v==='Non fonctionnel'||mB===3)p='P1 immédiate';else if(v==='Fonctionnel avec réserves'||mB===2)p='P2 sous quelques mois';else if(mS>=2)p='P3 à programmer';else if(v==='Fonctionnel')p='Aucune action';
+ const all=[...B,...Sx],sum=all.reduce((a,x)=>a+x[1],0);
+ return{v,p,why:v?(w?why.join(' · '):'Aucun critère défavorable'):`Renseigner en D : ${miss.join(', ')}`,mB,mS,sum,max:all.length*3,n:all.length,nR:R.length,bad:R.filter(r=>s[r[0]]==='2'||s[r[0]]==='3')};
+}
+
+/* ---------- Synchronisation ---------- */
+function setChip(k,v){document.querySelectorAll(`input[data-k="${k}"]`).forEach(i=>i.checked=i.value===v)}
+function sync(){
+ for(const k in FLD){const el=$('fl_'+k);if(el)el.hidden=!visible(k)}
+ document.querySelectorAll('input.x[data-on]').forEach(el=>{const [k,v]=el.dataset.on.split('|');const val=st[k];el.hidden=!(Array.isArray(val)?val.includes(v):val===v)});
+ for(const k in FLD){const o=FLD[k].o;if(!o.ph||o.t==='ph')continue;const w=$('w_'+k+'_ph');if(w)w.hidden=!(o.ph===1||st[k]===o.ph||(Array.isArray(st[k])&&st[k].includes(o.ph)))}
+ const ag=actG();
+ document.querySelectorAll('.cg').forEach(el=>el.hidden=!ag.includes(CG[+el.dataset.g]));
+ ALLR.forEach(([k])=>{const w=$('w_'+k+'_ph');if(w)w.hidden=!(st[k]==='2'||st[k]==='3'||(st[k+'_ph']||[]).length)});
+ $('chint').textContent=(st.type||[]).length?`Points affichés pour : ${st.type.join(', ')}.`:"Aucun type coché en A : tous les points sont affichés. Cochez le ou les types d'aménagement pour ne garder que les points utiles.";
+ const c=calc(st);
+ for(const [k,key,lab] of [['verdict','v','Verdict'],['prio','p','Priorité']]){
+  const auto=c[key],m=st[k+'_m'];
+  if(!m){st[k]=auto;setChip(k,auto)}
+  const a=$('a_'+k);a.className='auto'+(m?' ovr':'');
+  a.textContent=m?`Modifié à la main. Valeur calculée : ${auto||'à compléter'}. Justifier ci-dessous.`:(auto?`Calculé automatiquement${k==='verdict'?' : '+c.why:''}.`:`À compléter (${c.why}).`);
+ }
+ const lv=VD.indexOf(st.verdict);
+ $('s_vd').textContent=st.verdict||'À compléter';$('s_vd').className='v'+(lv>=0?' vd-'+lv:'');
+ $('s_pr').textContent=st.prio?st.prio.split(' ')[0]==='Aucune'?'Aucune':st.prio.split(' ')[0]:'—';
+ $('s_c').textContent=c.n?`max ${Math.max(c.mB??0,c.mS??0)} / 3 · ${Math.round(c.sum/c.max*100)} %`:'—';
+ $('csum').textContent=`${c.n} / ${c.nR} éléments notés`+(c.bad.length?` · ${c.bad.length} dégradé(s) ou critique(s) : ${c.bad.map(r=>r[1].split(' (')[0]+' = '+st[r[0]]).join(' ; ')}`:'')+(c.n?` · score de dégradation ${c.sum} / ${c.max}`:'');
+ $('s_ouv').textContent=[st.num?'N° '+st.num:'Sans numéro',st.cours].filter(Boolean).join(' · ');
+ const keys=[...Object.keys(FLD).filter(k=>visible(k)&&!/_j$/.test(k)&&FLD[k].o.t!=='ph'),...actR().map(r=>r[0])];
+ const pc=Math.round(keys.filter(k=>has(st[k])).length/keys.length*100);
+ $('s_pc').textContent=pc+' %';$('s_bar').style.width=pc+'%';
+}
+const MULTI=Object.keys(FLD).filter(k=>FLD[k].o.m);
+function norm(o){
+ if(o.gps&&!o.gps_d&&!o.gps_f){const [d,f]=String(o.gps).split('/');o.gps_d=(d||'').trim();o.gps_f=(f||'').trim()}delete o.gps;
+ if(o.pose&&!o.annee&&!o.gest){const [a,g]=String(o.pose).split('/');o.annee=(a||'').trim();o.gest=(g||'').trim()}delete o.pose;
+ if(o.e_last&&!o.e_nat)o.e_nat=o.e_last;delete o.e_last;
+ if(o.indices==='Oui'&&o.indices_x&&!o.ind_d)o.ind_d=o.indices_x;delete o.indices_x;
+ if(o.ind_d_ph){o.indices_ph=[...(o.indices_ph||[]),...o.ind_d_ph];delete o.ind_d_ph}
+ for(const k of MULTI)if(o[k]&&!Array.isArray(o[k]))o[k]=[o[k]];
+ return o;
+}
+function gst(k){const el=$('g_'+k);if(!el)return;const v=st[k],m=/^\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)\s*$/.exec(v||'');el.innerHTML=(st[k+'_acc']&&v?`Précision ± ${esc(st[k+'_acc'])} m. `:'')+(m?`<a href="https://www.openstreetmap.org/?mlat=${m[1]}&mlon=${m[2]}#map=18/${m[1]}/${m[2]}" target="_blank" rel="noopener">Voir sur la carte</a>`:'')}
+function load(){
+ norm(st);
+ document.querySelectorAll('[data-k]').forEach(el=>{const k=el.dataset.k,v=st[k];if(el.type==='checkbox')el.checked=Array.isArray(v)?v.includes(el.value):v===el.value;else el.value=v||''});
+ sync();gst('gps_d');gst('gps_f');
+ document.querySelectorAll('[data-phin]').forEach(i=>thumbs(i.dataset.phin));
+}
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){say('Mémoire pleine : exportez puis supprimez d\'anciennes fiches');return false}}};
+let tm;const draft=()=>{clearTimeout(tm);tm=setTimeout(()=>store.set(KD,st),300)};
+const say=t=>{$('msg').textContent=t;clearTimeout(say.t);say.t=setTimeout(()=>$('msg').textContent='',4000)};
+
+/* ---------- Saisie ---------- */
+function onEv(e){
+ const el=e.target,k=el.dataset&&el.dataset.k;if(!k)return;
+ if(el.type==='checkbox'){
+  if(e.type!=='change')return;
+  if(el.dataset.m){let a=(st[k]||[]).filter(v=>v!==el.value);if(el.checked)a.push(el.value);if(el.value==='Aucun'&&el.checked)a=['Aucun'];else if(el.checked)a=a.filter(v=>v!=='Aucun');st[k]=a;load1(k)}
+  else{st[k]=el.checked?el.value:'';if(el.checked)document.querySelectorAll(`input[data-k="${k}"]`).forEach(o=>{if(o!==el)o.checked=false})}
+  if(k==='verdict'||k==='prio'){const c=calc(st)[k==='verdict'?'v':'p'];st[k+'_m']=!!st[k]&&st[k]!==c;if(!st[k])st[k+'_m']=false}
+ }else{st[k]=el.value;if(el.closest('.gps')){delete st[k+'_acc'];gst(k)}}
+ sync();draft();
+}
+function load1(k){document.querySelectorAll(`input[data-k="${k}"]`).forEach(i=>i.checked=(st[k]||[]).includes(i.value))}
+$('form').addEventListener('change',onEv);$('form').addEventListener('input',onEv);
+$('form').addEventListener('change',async e=>{const i=e.target;if(!i.dataset||!i.dataset.phin)return;const k=i.dataset.phin,files=[...i.files];i.value='';if(!files.length)return;say('Ajout des photos…');
+ for(const f of files){try{const d=await shrink(f),id='p'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);await DB.put(id,d);(st[k]=st[k]||[]).push(id)}catch(err){say('Une image n\'a pas pu être lue')}}
+ thumbs(k);sync();draft();say(DB.db?'Photos ajoutées':'Photos ajoutées (non conservées après fermeture sur ce navigateur)')});
+$('form').addEventListener('click',e=>{
+ const d=e.target.closest('[data-phdel]');if(d){const k=d.dataset.phk,id=d.dataset.phdel;st[k]=(st[k]||[]).filter(x=>x!==id);if(!usedElsewhere(id))DB.del(id);thumbs(k);sync();draft();return}
+ const b=e.target.closest('[data-gps]');if(!b)return;const k=b.dataset.gps,el=$('g_'+k);
+ if(!navigator.geolocation){el.textContent='Localisation indisponible sur cet appareil : saisir à la main.';return}
+ b.disabled=true;el.textContent='Recherche de la position… (rester immobile, à découvert si possible)';
+ navigator.geolocation.getCurrentPosition(p=>{st[k]=`${p.coords.latitude.toFixed(5)}, ${p.coords.longitude.toFixed(5)}`;st[k+'_acc']=String(Math.round(p.coords.accuracy));$('f_'+k).value=st[k];b.disabled=false;sync();draft();gst(k);if(p.coords.accuracy>30)el.insertAdjacentText('afterbegin','Précision faible, réessayer dans un instant. ')},
+  err=>{b.disabled=false;el.textContent=err.code===1?"Localisation refusée ou bloquée (elle ne fonctionne pas dans la version Claude, seulement dans l'appli installée) : saisir à la main.":err.code===3?'Délai dépassé : réessayer à découvert.':'Position introuvable : réessayer ou saisir à la main.'},
+  {enableHighAccuracy:true,timeout:30000,maximumAge:0})});
+
+/* ---------- Photos : références ---------- */
+const phIds=s=>Object.keys(s).filter(k=>/_ph$/.test(k)).flatMap(k=>s[k]||[]);
+function usedElsewhere(id){return store.get(KL,[]).some(f=>phIds(f.st).includes(id))}
+
+/* ---------- Compte rendu ---------- */
+async function reportHTML(s){
+ const o=st;st=s;const c=calc(s),ag=actG();
+ const pics=async k=>{const ids=s[k]||[];if(!ids.length)return'';const u=await Promise.all(ids.map(id=>DB.get(id)));return `<div class="ph">${u.filter(Boolean).map(x=>`<img src="${x}" alt="">`).join('')}</div>`};
+ let h=`<h1>Fiche d'évaluation : ouvrage ${esc(s.num||'sans numéro')}</h1><p>${esc([s.rd,s.commune,s.cours].filter(Boolean).join(' · '))}</p><p><strong>Verdict : ${esc(s.verdict||'à compléter')}</strong> · <strong>Priorité : ${esc(s.prio||'à compléter')}</strong> · État technique : ${c.n?`max ${Math.max(c.mB??0,c.mS??0)}/3, score ${c.sum}/${c.max}`:'non noté'}</p>`;
+ for(const sec of S){
+  h+=`<h2>${sec.id}. ${esc(sec.t)}</h2><table>`;
+  if(sec.c){for(const g of ag){h+=`<tr><td colspan="2"><strong>${esc(g.t)}</strong></td></tr>`;for(const [k,l,b] of g.r){const v=s[k];h+=`<tr><td>${esc(l)}${b?' (bloquant)':''}</td><td>${v?(v==='NA'?'N/A':esc(v)):'—'}${s[k+'_r']?' · '+esc(s[k+'_r']):''}${await pics(k+'_ph')}</td></tr>`}}}
+  for(const [k,l,op={}] of sec.f||[]){if(op.show&&!op.show(s))continue;if(op.t==='ph'){const p=await pics(k+'_ph');if(p)h+=`<tr><td>${esc(l)}</td><td>${p}</td></tr>`;continue}
+   let v=fmt(k);if(op.auto)v+=s[k+'_m']?' (modifié à la main)':v?' (calculé)':'';h+=`<tr><td>${esc(l)}</td><td>${esc(v)||'—'}${op.ph?await pics(k+'_ph'):''}</td></tr>`}
+  if(sec.id==='D')h+=`<tr><td>Règle appliquée</td><td>${esc(c.why)}</td></tr>`;
+  h+='</table>';
+ }
+ h+=`<h2>Sources des valeurs de référence</h2>${document.querySelector('#sources ol').outerHTML}`;
+ st=o;return h;
+}
+function reportText(s){
+ const o=st;st=s;const c=calc(s),L=["FICHE D'ÉVALUATION DES OUVRAGES À VISON",''];
+ for(const sec of S){L.push(`${sec.id}. ${sec.t.toUpperCase()}`);
+  if(sec.c)actG().forEach(g=>{L.push(`  ${g.t}`);g.r.forEach(([k,l])=>{const v=s[k];L.push(`- ${l} : ${v?(v==='NA'?'N/A':v):'—'}${s[k+'_r']?' — '+s[k+'_r']:''}`)})});
+  for(const [k,l,op={}] of sec.f||[]){if((op.show&&!op.show(s))||op.t==='ph')continue;L.push(`- ${l} : ${fmt(k)||'—'}`)}
+  if(sec.id==='D')L.push(`- Règle appliquée : ${c.why}`);L.push('')}
+ L.push('SOURCES DES VALEURS DE RÉFÉRENCE');document.querySelectorAll('#sources li').forEach((li,i)=>L.push(`${i+1}. ${li.textContent.trim()}`));
+ st=o;return L.join('\n');
+}
+const fullDoc=b=>`<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Compte rendu ouvrage ${esc(st.num||'')}</title><style>body{font:15px/1.45 system-ui,sans-serif;color:#13201f;max-width:860px;margin:0 auto;padding:20px}h1{font-size:26px}h2{font-size:19px;color:#0d4f57;margin-top:22px}table{width:100%;border-collapse:collapse}td{border-top:1px solid #c9d9d6;padding:6px 8px 6px 0;vertical-align:top}td:first-child{width:38%;color:#4f6563}.ph{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.ph img{width:220px;max-width:48%;border-radius:6px}@media print{h2{break-after:avoid}tr{break-inside:avoid}}</style></head><body>${b}</body></html>`;
+let DLNS=null;try{if(window.claude&&window.claude.use)window.claude.use('downloads').then(n=>{DLNS=n}).catch(()=>{})}catch(e){}
+async function dl(name,text,type){const bl=new Blob([text],{type});if(DLNS){try{await DLNS.save({filename:name,data:bl});return true}catch(e){say(e&&e.code==='declined'?'Téléchargement annulé':'Téléchargement impossible ici');return false}}const u=URL.createObjectURL(bl),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),3000);return true}
+const stamp=()=>nowL().replace('T','_').replace(':','h');
+const fname=()=>`compte-rendu_ouvrage-${(st.num||'sans-numero').replace(/[^\p{L}\p{N}._-]+/gu,'-')}_${stamp()}.html`;
+const inClaude=!/github\.io|netlify|localhost|127\.0\.0\.1/.test(location.hostname)&&location.protocol!=='file:'&&!matchMedia('(display-mode: standalone)').matches;
+$('b_rep').onclick=async()=>{$('repbody').innerHTML=await reportHTML(st);$('r_note').textContent=inClaude&&!DLNS?"Dans la version Claude, le téléchargement est bloqué : utilisez l'appli installée, ou « Copier le texte ».":"Le fichier HTML s'ouvre dans le navigateur et s'imprime en PDF.";$('rep').classList.add('on');$('r_close').focus()};
+$('r_close').onclick=()=>$('rep').classList.remove('on');
+$('r_dl').onclick=async()=>{if(await dl(fname(),fullDoc(await reportHTML(st)),'text/html'))say('Compte rendu téléchargé')};
+$('r_copy').onclick=async()=>{try{await navigator.clipboard.writeText(reportText(st));say('Texte copié')}catch(e){say('Copie impossible ici')}};
+if(navigator.share){const b=$('r_share');b.hidden=false;b.onclick=async()=>{try{const f=new File([fullDoc(await reportHTML(st))],fname(),{type:'text/html'});if(navigator.canShare&&navigator.canShare({files:[f]}))await navigator.share({title:`Ouvrage ${st.num||''}`,files:[f]});else await navigator.share({title:`Ouvrage ${st.num||''}`,text:reportText(st)})}catch(e){}}}
+
+/* ---------- Fiches enregistrées ---------- */
+const dlg=$('dlg');let dlgOk=null;
+function ask(t,ok){$('dlg_t').textContent=t;dlgOk=ok;try{dlg.showModal()}catch(e){if(ok)ok()}}
+$('dlg_ok').onclick=()=>{dlg.close();if(dlgOk)dlgOk()};$('dlg_no').onclick=()=>dlg.close();
+function list(){
+ const a=store.get(KL,[]);
+ $('list').innerHTML=a.length?a.map((f,i)=>`<li><div><strong>${esc(f.st.num?'N° '+f.st.num:'Sans numéro')}${f.st.cours?' · '+esc(f.st.cours):''}</strong><span>${esc([f.st.commune,f.st.date?String(f.st.date).replace('T',' '):'',f.st.verdict,f.st.prio].filter(Boolean).join(' · '))}</span></div><div class="act"><button type="button" data-o="${i}">Ouvrir</button><button type="button" data-d="${i}">Supprimer</button></div></li>`).join(''):'<li class="empty">Aucune fiche enregistrée pour l\'instant.</li>';
+}
+$('b_save').onclick=()=>{const a=store.get(KL,[]);if(!st.uid)st.uid=Date.now().toString(36);const i=a.findIndex(f=>f.st.uid===st.uid);const rec={st:JSON.parse(JSON.stringify(st))};if(i>=0)a[i]=rec;else a.unshift(rec);if(store.set(KL,a)){store.set(KD,st);list();say('Fiche enregistrée')}};
+$('list').onclick=e=>{const b=e.target.closest('button');if(!b)return;const a=store.get(KL,[]);
+ if(b.dataset.o!=null){const f=a[+b.dataset.o];ask(`Ouvrir la fiche ${f.st.num||'sans numéro'} ? Les modifications non enregistrées de la fiche en cours seront perdues.`,()=>{st=JSON.parse(JSON.stringify(f.st));load();draft();scrollTo(0,0)})}
+ if(b.dataset.d!=null){const i=+b.dataset.d;ask(`Supprimer la fiche ${a[i].st.num||'sans numéro'} et ses photos ?`,()=>{const gone=a.splice(i,1)[0];store.set(KL,a);const keep=new Set([...a.flatMap(f=>phIds(f.st)),...phIds(st)]);phIds(gone.st).forEach(id=>{if(!keep.has(id))DB.del(id)});list();say('Fiche supprimée')})}};
+function fresh(s){const keep=new Set(store.get(KL,[]).flatMap(f=>phIds(f.st)));phIds(st).forEach(id=>{if(!keep.has(id))DB.del(id)});st=s;load();draft();scrollTo(0,0)}
+$('b_new').onclick=()=>ask('Commencer une nouvelle fiche ? Les modifications non enregistrées seront perdues.',()=>fresh({date:nowL()}));
+$('b_ex').onclick=()=>ask('Remplacer la fiche en cours par un exemple fictif ?',()=>fresh({num:'EX-01',rd:'RD 000 / PR 12+300',commune:'Commune exemple',cours:'Ruisseau exemple',type:['Palissade bois','Encorbellement'],annee:'2019',gest:'Gestionnaire exemple',date:nowL(),obs:'Observateur exemple',visite:'Inspection annuelle',cond:'Couvert, eaux moyennes',habitat:['Ripisylve','Prairie'],berge:'Discontinue',indices:'Non',mort:'Non',donnees:'À vérifier',c0:'1',c1:'2',c2:'1',c3:'1',c4:'2',pb1:'1',pb2:'1',pb3:'2',c6:'1',en_l:'0',en_t:'0',en3:'1',en1:'0',en2:'2',c8:'0',c9:'2',c10:'0',c11:'3',c1_r:'Extrémité aval trop courte, contournement possible',c4_r:'3 planches pourries côté amont',d_cont:'Partielle',d_dir:'Partiellement',d_pass:'Oui',d_ind:'Non recherché',e_need:['Fauche','Réparation'],e_per:'À vérifier',e_vol:'Non',action:"Remplacer les planches, prolonger l'extrémité aval, faucher les abords",rem:'Exemple fictif, à effacer avec « Nouvelle fiche »'}));
+
+/* ---------- Export / import ---------- */
+$('b_exp').onclick=async()=>{const a=store.get(KL,[]);if(!a.length){say('Aucune fiche enregistrée à exporter');return}say('Préparation de l\'export…');const photos={};for(const id of new Set(a.flatMap(f=>phIds(f.st)))){const d=await DB.get(id);if(d)photos[id]=d}
+ if(await dl(`fiches-vison_${stamp()}.json`,JSON.stringify({app:'fiche-vison',v:2,fiches:a,photos}),'application/json'))say(`${a.length} fiche(s) exportée(s) avec ${Object.keys(photos).length} photo(s)`)};
+$('b_csv').onclick=()=>{const a=store.get(KL,[]);if(!a.length){say('Aucune fiche enregistrée à exporter');return}
+ const cols=[...Object.keys(FLD).filter(k=>FLD[k].o.t!=='ph').map(k=>[k,FLD[k].l]),...ALLR.flatMap(([k,l])=>[[k,'C · '+l],[k+'_r','C · '+l+' (remarques)']])];
+ const cell=v=>{v=String(v??'');return /[;"\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
+ const rows=[cols.map(c=>c[1]).concat('Nombre de photos').map(cell).join(';'),...a.map(f=>{const o=st;st=norm(JSON.parse(JSON.stringify(f.st)));const r=cols.map(([k])=>fmt(k)).concat(phIds(st).length);st=o;return r.map(cell).join(';')})];
+ dl(`fiches-vison_${stamp()}.csv`,'\ufeff'+rows.join('\r\n'),'text/csv').then(ok=>{if(ok)say('Tableau exporté')})};
+$('f_imp').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=async()=>{try{const d=JSON.parse(r.result),inc=Array.isArray(d)?d:d.fiches;if(!Array.isArray(inc))throw 0;
+ for(const [id,u] of Object.entries(d.photos||{}))await DB.put(id,u);
+ const a=store.get(KL,[]);let n=0,u=0;for(const x of inc){if(!x||!x.st)continue;norm(x.st);if(!x.st.uid)x.st.uid=Date.now().toString(36)+Math.random().toString(36).slice(2,6);const i=a.findIndex(y=>y.st.uid===x.st.uid);if(i>=0){a[i]=x;u++}else{a.push(x);n++}}
+ store.set(KL,a);list();say(`${n} fiche(s) ajoutée(s), ${u} mise(s) à jour`)}catch(err){say('Fichier non reconnu')}e.target.value=''};r.readAsText(f)};
+
+/* ---------- Démarrage ---------- */
+DB.open().then(()=>{st=store.get(KD,null)||{date:nowL()};load();list()});
+if('serviceWorker' in navigator&&location.protocol!=='file:'&&!inClaude)navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script>
+</body>
+</html>
